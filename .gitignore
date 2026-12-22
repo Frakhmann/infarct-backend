@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep production template)
+.env
+.env.*
+!.env.production.example
+
+# Uploaded media assets (transferred separately via rsync)
+uploads/
+
+# SQL dumps & backups
+*.sql
+*.dump
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store

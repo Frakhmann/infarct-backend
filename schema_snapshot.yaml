@@ -1,0 +1,5543 @@
+version: 1
+directus: 9.11.0
+collections:
+  - collection: Counter
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: Counter
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: null
+      item_duplication_fields: null
+      note: null
+      singleton: true
+      sort: 2
+      sort_field: null
+      translations:
+        - plural: Счётчики статистики
+          language: ru-RU
+          singular: Счётчики статистики
+          translation: Счётчики статистики
+        - plural: Счётчики статистики
+          language: en-US
+          singular: Счётчики статистики
+          translation: Счётчики статистики
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: Counter
+      schema: directus
+  - collection: ambassadors
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: status
+      archive_value: archived
+      collapse: open
+      collection: ambassadors
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: groups
+      item_duplication_fields: null
+      note: Амбассадоры фонда
+      singleton: false
+      sort: 6
+      sort_field: sort
+      translations:
+        - plural: Амбассадоры
+          language: ru-RU
+          singular: Амбассадор
+          translation: Амбассадоры
+        - plural: Амбассадоры
+          language: en-US
+          singular: Амбассадор
+          translation: Амбассадоры
+      unarchive_value: draft
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: ambassadors
+      schema: directus
+  - collection: articles
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: articles
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: null
+      item_duplication_fields:
+        - img.storage
+      note: null
+      singleton: false
+      sort: 8
+      sort_field: null
+      translations:
+        - plural: Статьи
+          language: ru-RU
+          singular: Статья
+          translation: Советы врачей (статьи)
+        - plural: Статьи
+          language: en-US
+          singular: Статья
+          translation: Советы врачей (статьи)
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: articles
+      schema: directus
+  - collection: autopayment
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: autopayment
+      color: null
+      display_template: null
+      group: null
+      hidden: true
+      icon: null
+      item_duplication_fields: null
+      note: null
+      singleton: false
+      sort: 91
+      sort_field: null
+      translations:
+        - plural: Автоплатежи (отключено)
+          language: ru-RU
+          singular: Автоплатежи (отключено)
+          translation: Автоплатежи (отключено)
+        - plural: Автоплатежи (отключено)
+          language: en-US
+          singular: Автоплатежи (отключено)
+          translation: Автоплатежи (отключено)
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: autopayment
+      schema: directus
+  - collection: contactpage
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: contactpage
+      color: '#00EEFF'
+      display_template: null
+      group: null
+      hidden: false
+      icon: null
+      item_duplication_fields: null
+      note: null
+      singleton: true
+      sort: 11
+      sort_field: null
+      translations:
+        - plural: Контакты
+          language: ru-RU
+          singular: Контакты
+          translation: Контакты
+        - plural: Контакты
+          language: en-US
+          singular: Контакты
+          translation: Контакты
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: contactpage
+      schema: directus
+  - collection: contacts
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: contacts
+      color: null
+      display_template: null
+      group: null
+      hidden: true
+      icon: null
+      item_duplication_fields: null
+      note: null
+      singleton: true
+      sort: 90
+      sort_field: null
+      translations:
+        - plural: Контакты (устаревшее)
+          language: ru-RU
+          singular: Контакты (устаревшее)
+          translation: Контакты (устаревшее)
+        - plural: Контакты (устаревшее)
+          language: en-US
+          singular: Контакты (устаревшее)
+          translation: Контакты (устаревшее)
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: contacts
+      schema: directus
+  - collection: homepage
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: homepage
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: home
+      item_duplication_fields: null
+      note: >-
+        Настройки главной страницы: «О фонде» (ссылка документов) и «Чем
+        занимается фонд»
+      singleton: true
+      sort: 1
+      sort_field: null
+      translations:
+        - plural: Главная страница
+          language: ru-RU
+          singular: Главная страница
+          translation: Главная страница
+        - plural: Главная страница
+          language: en-US
+          singular: Главная страница
+          translation: Главная страница
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: homepage
+      schema: directus
+  - collection: mobile_centers
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: mobile_centers
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: local_hospital
+      item_duplication_fields: null
+      note: Блок «Мобильные центры» на главной странице
+      singleton: true
+      sort: 3
+      sort_field: null
+      translations:
+        - plural: Мобильные центры (описание)
+          language: ru-RU
+          singular: Мобильные центры (описание)
+          translation: Мобильные центры (описание)
+        - plural: Мобильные центры (описание)
+          language: en-US
+          singular: Мобильные центры (описание)
+          translation: Мобильные центры (описание)
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: mobile_centers
+      schema: directus
+  - collection: mobile_centers_cities
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: status
+      archive_value: archived
+      collapse: open
+      collection: mobile_centers_cities
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: location_on
+      item_duplication_fields: null
+      note: Города мобильных центров (координаты для карты)
+      singleton: false
+      sort: 4
+      sort_field: sort
+      translations:
+        - plural: Города
+          language: ru-RU
+          singular: Город
+          translation: Города мобильных центров
+        - plural: Города
+          language: en-US
+          singular: Город
+          translation: Города мобильных центров
+      unarchive_value: draft
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: mobile_centers_cities
+      schema: directus
+  - collection: news
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: news
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: null
+      item_duplication_fields: null
+      note: null
+      singleton: false
+      sort: 7
+      sort_field: null
+      translations:
+        - plural: Новости и СМИ
+          language: ru-RU
+          singular: Новость
+          translation: Новости и СМИ
+        - plural: Новости и СМИ
+          language: en-US
+          singular: Новость
+          translation: Новости и СМИ
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: news
+      schema: directus
+  - collection: news_dfghdsa
+    meta:
+      accountability: all
+      archive_app_filter: false
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: news_dfghdsa
+      color: null
+      display_template: null
+      group: null
+      hidden: true
+      icon: import_export
+      item_duplication_fields: null
+      note: null
+      singleton: false
+      sort: null
+      sort_field: null
+      translations: null
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: news_dfghdsa
+      schema: directus
+  - collection: partners
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: partners
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: null
+      item_duplication_fields: null
+      note: null
+      singleton: false
+      sort: 9
+      sort_field: null
+      translations:
+        - plural: Партнёры
+          language: ru-RU
+          singular: Партнёр
+          translation: Партнёры
+        - plural: Партнёры
+          language: en-US
+          singular: Партнёр
+          translation: Партнёры
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: partners
+      schema: directus
+  - collection: reports
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: null
+      archive_value: null
+      collapse: open
+      collection: reports
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: null
+      item_duplication_fields: null
+      note: null
+      singleton: false
+      sort: 10
+      sort_field: null
+      translations:
+        - plural: Документы и отчёты
+          language: ru-RU
+          singular: Документ
+          translation: Документы и отчёты
+        - plural: Документы и отчёты
+          language: en-US
+          singular: Документ
+          translation: Документы и отчёты
+      unarchive_value: null
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: reports
+      schema: directus
+  - collection: team
+    meta:
+      accountability: all
+      archive_app_filter: true
+      archive_field: status
+      archive_value: archived
+      collapse: open
+      collection: team
+      color: null
+      display_template: null
+      group: null
+      hidden: false
+      icon: badge
+      item_duplication_fields: null
+      note: Команда фонда (главная страница)
+      singleton: false
+      sort: 5
+      sort_field: sort
+      translations:
+        - plural: Команда фонда
+          language: ru-RU
+          singular: Участник
+          translation: Команда фонда
+        - plural: Команда фонда
+          language: en-US
+          singular: Участник
+          translation: Команда фонда
+      unarchive_value: draft
+    schema:
+      collation: utf8mb4_0900_ai_ci
+      comment: ''
+      engine: InnoDB
+      name: team
+      schema: directus
+fields:
+  - collection: Counter
+    field: Cities
+    meta:
+      collection: Counter
+      conditions: null
+      display: null
+      display_options: null
+      field: Cities
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options:
+        placeholder: Кол-во городов
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Количество городов (число)
+        - language: en-US
+          translation: Количество городов (число)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Cities
+      numeric_precision: null
+      numeric_scale: null
+      table: Counter
+    type: string
+  - collection: Counter
+    field: Number
+    meta:
+      collection: Counter
+      conditions: null
+      display: null
+      display_options: null
+      field: Number
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options:
+        placeholder: Спасенные жизни
+      readonly: false
+      required: false
+      sort: 1
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Спасённые жизни (число)
+        - language: en-US
+          translation: Спасённые жизни (число)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: '0'
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Number
+      numeric_precision: null
+      numeric_scale: null
+      table: Counter
+    type: string
+  - collection: Counter
+    field: People
+    meta:
+      collection: Counter
+      conditions: null
+      display: null
+      display_options: null
+      field: People
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options:
+        placeholder: Кол-во обследований
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Прошли обследование (число)
+        - language: en-US
+          translation: Прошли обследование (число)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: People
+      numeric_precision: null
+      numeric_scale: null
+      table: Counter
+    type: string
+  - collection: Counter
+    field: cities_unit
+    meta:
+      collection: Counter
+      conditions: null
+      display: null
+      display_options: null
+      field: cities_unit
+      group: null
+      hidden: false
+      interface: input
+      note: Единица измерения для количества городов
+      options:
+        placeholder: 'Например: городов'
+      readonly: false
+      required: false
+      sort: 6
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Количество городов (ед. измерения)
+        - language: en-US
+          translation: Количество городов (ед. измерения)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: cities_unit
+      numeric_precision: null
+      numeric_scale: null
+      table: Counter
+    type: string
+  - collection: Counter
+    field: id
+    meta:
+      collection: Counter
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: Counter
+    type: integer
+  - collection: Counter
+    field: people_unit
+    meta:
+      collection: Counter
+      conditions: null
+      display: null
+      display_options: null
+      field: people_unit
+      group: null
+      hidden: false
+      interface: input
+      note: Единица измерения для прошедших обследование
+      options:
+        placeholder: 'Например: чел. / тыс.'
+      readonly: false
+      required: false
+      sort: 4
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Прошли обследование (ед. измерения)
+        - language: en-US
+          translation: Прошли обследование (ед. измерения)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: people_unit
+      numeric_precision: null
+      numeric_scale: null
+      table: Counter
+    type: string
+  - collection: Counter
+    field: unit
+    meta:
+      collection: Counter
+      conditions: null
+      display: null
+      display_options: null
+      field: unit
+      group: null
+      hidden: false
+      interface: input
+      note: Единица измерения для спасённых жизней
+      options:
+        placeholder: 'Например: тыс. / +'
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Спасённые жизни (ед. измерения)
+        - language: en-US
+          translation: Спасённые жизни (ед. измерения)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: unit
+      numeric_precision: null
+      numeric_scale: null
+      table: Counter
+    type: string
+  - collection: ambassadors
+    field: description
+    meta:
+      collection: ambassadors
+      conditions: null
+      display: null
+      display_options: null
+      field: description
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: Описание
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Описание / должность
+        - language: en-US
+          translation: Описание / должность
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: description
+      numeric_precision: null
+      numeric_scale: null
+      table: ambassadors
+    type: text
+  - collection: ambassadors
+    field: full_name
+    meta:
+      collection: ambassadors
+      conditions: null
+      display: null
+      display_options: null
+      field: full_name
+      group: null
+      hidden: false
+      interface: input
+      note: ФИО амбассадора
+      options: null
+      readonly: false
+      required: true
+      sort: 4
+      special: null
+      translations:
+        - language: ru-RU
+          translation: ФИО
+        - language: en-US
+          translation: ФИО
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: full_name
+      numeric_precision: null
+      numeric_scale: null
+      table: ambassadors
+    type: string
+  - collection: ambassadors
+    field: id
+    meta:
+      collection: ambassadors
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: ambassadors
+    type: integer
+  - collection: ambassadors
+    field: photo
+    meta:
+      collection: ambassadors
+      conditions: null
+      display: null
+      display_options: null
+      field: photo
+      group: null
+      hidden: false
+      interface: file-image
+      note: Фотография
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special:
+        - file
+      translations:
+        - language: ru-RU
+          translation: Фотография
+        - language: en-US
+          translation: Фотография
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: photo
+      numeric_precision: null
+      numeric_scale: null
+      table: ambassadors
+    type: uuid
+  - collection: ambassadors
+    field: sort
+    meta:
+      collection: ambassadors
+      conditions: null
+      display: null
+      display_options: null
+      field: sort
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: sort
+      numeric_precision: 10
+      numeric_scale: 0
+      table: ambassadors
+    type: integer
+  - collection: ambassadors
+    field: status
+    meta:
+      collection: ambassadors
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: $t:published
+            value: published
+            background: var(--primary)
+            foreground: '#FFFFFF'
+          - text: $t:draft
+            value: draft
+            background: '#D3DAE4'
+            foreground: '#18222F'
+          - text: $t:archived
+            value: archived
+            background: var(--warning)
+            foreground: '#FFFFFF'
+        showAsDot: true
+      field: status
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: Статус публикации
+      options:
+        choices:
+          - text: $t:published
+            value: published
+          - text: $t:draft
+            value: draft
+          - text: $t:archived
+            value: archived
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Статус публикации
+        - language: en-US
+          translation: Статус публикации
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: published
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: status
+      numeric_precision: null
+      numeric_scale: null
+      table: ambassadors
+    type: string
+  - collection: articles
+    field: background
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: background
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: 8
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Цвет бейджа (HEX)
+        - language: en-US
+          translation: Цвет бейджа (HEX)
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: background
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: string
+  - collection: articles
+    field: content
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: content
+      group: null
+      hidden: false
+      interface: input-rich-text-html
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Основной текст
+        - language: en-US
+          translation: Основной текст
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: content
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: text
+  - collection: articles
+    field: date
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: date
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Дата публикации
+        - language: en-US
+          translation: Дата публикации
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: date
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: string
+  - collection: articles
+    field: desc
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: desc
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 4
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Краткое описание
+        - language: en-US
+          translation: Краткое описание
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: desc
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: string
+  - collection: articles
+    field: id
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: articles
+    type: integer
+  - collection: articles
+    field: img
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: img
+      group: null
+      hidden: false
+      interface: file-image
+      note: null
+      options:
+        crop: false
+      readonly: false
+      required: false
+      sort: 2
+      special:
+        - file
+      translations:
+        - language: ru-RU
+          translation: Изображение
+        - language: en-US
+          translation: Изображение
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: img
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: uuid
+  - collection: articles
+    field: secondcontent
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: secondcontent
+      group: null
+      hidden: false
+      interface: input-rich-text-md
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 10
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Вторая часть текста
+        - language: en-US
+          translation: Вторая часть текста
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: secondcontent
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: text
+  - collection: articles
+    field: secondvideo
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: secondvideo
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options:
+        placeholder: https://www.youtube.com/embed/w3jpKJSrV_k
+      readonly: false
+      required: false
+      sort: 11
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Второе видео (ссылка)
+        - language: en-US
+          translation: Второе видео (ссылка)
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: secondvideo
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: string
+  - collection: articles
+    field: tag
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: tag
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: 7
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Тег / бейдж автора
+        - language: en-US
+          translation: Тег / бейдж автора
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: tag
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: string
+  - collection: articles
+    field: title
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Заголовок статьи
+        - language: en-US
+          translation: Заголовок статьи
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: title
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: string
+  - collection: articles
+    field: video
+    meta:
+      collection: articles
+      conditions: null
+      display: null
+      display_options: null
+      field: video
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options:
+        placeholder: https://www.youtube.com/embed/w3jpKJSrV_k
+      readonly: false
+      required: false
+      sort: 9
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Видео (ссылка)
+        - language: en-US
+          translation: Видео (ссылка)
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: video
+      numeric_precision: null
+      numeric_scale: null
+      table: articles
+    type: string
+  - collection: autopayment
+    field: amount
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: amount
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: amount
+      numeric_precision: null
+      numeric_scale: null
+      table: autopayment
+    type: string
+  - collection: autopayment
+    field: dateLastPayment
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: dateLastPayment
+      group: null
+      hidden: false
+      interface: datetime
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 8
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: datetime
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: dateLastPayment
+      numeric_precision: null
+      numeric_scale: null
+      table: autopayment
+    type: dateTime
+  - collection: autopayment
+    field: dateStart
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: dateStart
+      group: null
+      hidden: false
+      interface: datetime
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 7
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: datetime
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: dateStart
+      numeric_precision: null
+      numeric_scale: null
+      table: autopayment
+    type: dateTime
+  - collection: autopayment
+    field: description
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: description
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: description
+      numeric_precision: null
+      numeric_scale: null
+      table: autopayment
+    type: string
+  - collection: autopayment
+    field: email
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: email
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 4
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: true
+      max_length: 255
+      name: email
+      numeric_precision: null
+      numeric_scale: null
+      table: autopayment
+    type: string
+  - collection: autopayment
+    field: id
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: autopayment
+    type: integer
+  - collection: autopayment
+    field: orderId
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: orderId
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: orderId
+      numeric_precision: null
+      numeric_scale: null
+      table: autopayment
+    type: string
+  - collection: autopayment
+    field: orderNumber
+    meta:
+      collection: autopayment
+      conditions: null
+      display: null
+      display_options: null
+      field: orderNumber
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: orderNumber
+      numeric_precision: null
+      numeric_scale: null
+      table: autopayment
+    type: string
+  - collection: contactpage
+    field: address
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: address
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: 3
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Адрес
+        - language: en-US
+          translation: Адрес
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: address
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: addresslink
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: addresslink
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: 4
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Ссылка на карту
+        - language: en-US
+          translation: Ссылка на карту
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: addresslink
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: documents
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: documents
+      group: null
+      hidden: false
+      interface: list
+      note: null
+      options:
+        fields:
+          - meta:
+              type: string
+              field: filename
+              interface: null
+            name: filename
+            type: string
+            field: filename
+          - meta:
+              field: link
+            name: link
+            field: link
+      readonly: false
+      required: false
+      sort: 14
+      special:
+        - cast-json
+      translations:
+        - language: ru-RU
+          translation: Документы
+        - language: en-US
+          translation: Документы
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: json
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: documents
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: json
+  - collection: contactpage
+    field: id
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: contactpage
+    type: integer
+  - collection: contactpage
+    field: mail
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: mail
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Электронная почта
+        - language: en-US
+          translation: Электронная почта
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: mail
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: ok
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: ok
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 9
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Ссылка на Одноклассники
+        - language: en-US
+          translation: Ссылка на Одноклассники
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: ok
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: oktitle
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: oktitle
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 10
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Подпись кнопки Одноклассники
+        - language: en-US
+          translation: Подпись кнопки Одноклассники
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: oktitle
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: phone
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: phone
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Телефон
+        - language: en-US
+          translation: Телефон
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: phone
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: requisites
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: requisites
+      group: null
+      hidden: false
+      interface: list
+      note: null
+      options:
+        fields:
+          - meta:
+              type: string
+              field: name
+              interface: null
+            name: name
+            type: string
+            field: name
+          - meta:
+              type: string
+              field: desc
+              interface: null
+            name: desc
+            type: string
+            field: desc
+      readonly: false
+      required: false
+      sort: 13
+      special:
+        - cast-json
+      translations:
+        - language: ru-RU
+          translation: Реквизиты
+        - language: en-US
+          translation: Реквизиты
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: json
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: requisites
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: json
+  - collection: contactpage
+    field: tg
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: tg
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: 11
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Ссылка на Telegram
+        - language: en-US
+          translation: Ссылка на Telegram
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: tg
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: tgtitle
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: tgtitle
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 12
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Подпись кнопки Telegram
+        - language: en-US
+          translation: Подпись кнопки Telegram
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: tgtitle
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: title
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: 2
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Название фонда
+        - language: en-US
+          translation: Название фонда
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: title
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: vk
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: vk
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 7
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Ссылка на VK
+        - language: en-US
+          translation: Ссылка на VK
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: vk
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contactpage
+    field: vktitle
+    meta:
+      collection: contactpage
+      conditions: null
+      display: null
+      display_options: null
+      field: vktitle
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: 8
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Подпись кнопки VK
+        - language: en-US
+          translation: Подпись кнопки VK
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: vktitle
+      numeric_precision: null
+      numeric_scale: null
+      table: contactpage
+    type: string
+  - collection: contacts
+    field: Address
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Address
+      group: Infarct
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Address
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: Docs
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Docs
+      group: accordion-owigmb
+      hidden: false
+      interface: group-raw
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 2
+      special:
+        - alias
+        - group
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema: null
+    type: alias
+  - collection: contacts
+    field: Files
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Files
+      group: Docs
+      hidden: false
+      interface: list
+      note: null
+      options:
+        fields:
+          - meta:
+              field: file_name
+            name: file_name
+            field: file_name
+          - meta:
+              type: string
+              field: file_url
+              interface: null
+            name: file_url
+            type: string
+            field: file_url
+      readonly: false
+      required: false
+      sort: 1
+      special:
+        - cast-json
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: json
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: Files
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: json
+  - collection: contacts
+    field: Fill_name
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Fill_name
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Fill_name
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: General_director
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: General_director
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 8
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: General_director
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: INN
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: INN
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: INN
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: Infarct
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Infarct
+      group: accordion-owigmb
+      hidden: false
+      interface: group-raw
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 1
+      special:
+        - alias
+        - group
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema: null
+    type: alias
+  - collection: contacts
+    field: Main_OKVED
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Main_OKVED
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 9
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Main_OKVED
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: OGRN
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: OGRN
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 7
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: OGRN
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: Requisites
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Requisites
+      group: accordion-owigmb
+      hidden: false
+      interface: group-raw
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special:
+        - alias
+        - group
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema: null
+    type: alias
+  - collection: contacts
+    field: Shipping_address
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Shipping_address
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 4
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Shipping_address
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: Short_name
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Short_name
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Short_name
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: Telephone
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: Telephone
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 11
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: Telephone
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: accordion-owigmb
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: accordion-owigmb
+      group: null
+      hidden: false
+      interface: group-accordion
+      note: null
+      options:
+        start: first
+      readonly: false
+      required: false
+      sort: 4
+      special:
+        - alias
+        - group
+        - no-data
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema: null
+    type: alias
+  - collection: contacts
+    field: additional_OKVED
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: additional_OKVED
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 10
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: additional_OKVED
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: date_updated
+    meta:
+      collection: contacts
+      conditions: null
+      display: datetime
+      display_options:
+        relative: true
+      field: date_updated
+      group: null
+      hidden: true
+      interface: datetime
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 3
+      special:
+        - date-updated
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: timestamp
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: date_updated
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: timestamp
+  - collection: contacts
+    field: email
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: email
+      group: Infarct
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: email
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: id
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: contacts
+    type: integer
+  - collection: contacts
+    field: legal_address
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: legal_address
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: legal_address
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: lines
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: lines
+      group: null
+      hidden: false
+      interface: list-o2m
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special:
+        - o2m
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema: null
+    type: alias
+  - collection: contacts
+    field: mail
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: mail
+      group: Requisites
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: mail
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: phone
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: phone
+      group: Infarct
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: phone
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: contacts
+    field: testy
+    meta:
+      collection: contacts
+      conditions: null
+      display: null
+      display_options: null
+      field: testy
+      group: null
+      hidden: false
+      interface: map
+      note: null
+      options:
+        defaultView:
+          bearing: 0
+          center:
+            lat: 0
+            lng: 0
+          pitch: 0
+          zoom: 0
+        geometryType: Point
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: point
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: testy
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: geometry.Point
+  - collection: contacts
+    field: user_updated
+    meta:
+      collection: contacts
+      conditions: null
+      display: user
+      display_options: null
+      field: user_updated
+      group: null
+      hidden: true
+      interface: select-dropdown-m2o
+      note: null
+      options:
+        template: '{{avatar.$thumbnail}} {{first_name}} {{last_name}}'
+      readonly: true
+      required: false
+      sort: 2
+      special:
+        - user-updated
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_users
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: user_updated
+      numeric_precision: null
+      numeric_scale: null
+      table: contacts
+    type: string
+  - collection: homepage
+    field: activities_footnote
+    meta:
+      collection: homepage
+      conditions: null
+      display: null
+      display_options: null
+      field: activities_footnote
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: Сноска в блоке «Чем занимается фонд»
+      options: null
+      readonly: false
+      required: false
+      sort: 7
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Сноска со статистикой
+        - language: en-US
+          translation: Сноска со статистикой
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: activities_footnote
+      numeric_precision: null
+      numeric_scale: null
+      table: homepage
+    type: text
+  - collection: homepage
+    field: activities_paragraph_1
+    meta:
+      collection: homepage
+      conditions: null
+      display: null
+      display_options: null
+      field: activities_paragraph_1
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: Первый абзац блока «Чем занимается фонд»
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Первый абзац
+        - language: en-US
+          translation: Первый абзац
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: activities_paragraph_1
+      numeric_precision: null
+      numeric_scale: null
+      table: homepage
+    type: text
+  - collection: homepage
+    field: activities_paragraph_2
+    meta:
+      collection: homepage
+      conditions: null
+      display: null
+      display_options: null
+      field: activities_paragraph_2
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: Второй абзац блока «Чем занимается фонд»
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Второй абзац
+        - language: en-US
+          translation: Второй абзац
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: activities_paragraph_2
+      numeric_precision: null
+      numeric_scale: null
+      table: homepage
+    type: text
+  - collection: homepage
+    field: activities_title
+    meta:
+      collection: homepage
+      conditions: null
+      display: null
+      display_options: null
+      field: activities_title
+      group: null
+      hidden: false
+      interface: input
+      note: Заголовок блока «Чем занимается фонд»
+      options: null
+      readonly: false
+      required: false
+      sort: 4
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Заголовок блока «Чем занимается фонд»
+        - language: en-US
+          translation: Заголовок блока «Чем занимается фонд»
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: activities_title
+      numeric_precision: null
+      numeric_scale: null
+      table: homepage
+    type: string
+  - collection: homepage
+    field: documents_file
+    meta:
+      collection: homepage
+      conditions: null
+      display: null
+      display_options: null
+      field: documents_file
+      group: null
+      hidden: false
+      interface: file
+      note: >-
+        Опциональный файл для кнопки «Документы фонда» (если не задана внешняя
+        ссылка)
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special:
+        - file
+      translations:
+        - language: ru-RU
+          translation: Файл для кнопки «Документы фонда»
+        - language: en-US
+          translation: Файл для кнопки «Документы фонда»
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: documents_file
+      numeric_precision: null
+      numeric_scale: null
+      table: homepage
+    type: uuid
+  - collection: homepage
+    field: documents_link
+    meta:
+      collection: homepage
+      conditions: null
+      display: null
+      display_options: null
+      field: documents_link
+      group: null
+      hidden: false
+      interface: input
+      note: Редактируемая ссылка для кнопки «Документы фонда»
+      options:
+        placeholder: /reports или https://...
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Ссылка для кнопки «Документы фонда»
+        - language: en-US
+          translation: Ссылка для кнопки «Документы фонда»
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: /reports
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 500
+      name: documents_link
+      numeric_precision: null
+      numeric_scale: null
+      table: homepage
+    type: string
+  - collection: homepage
+    field: id
+    meta:
+      collection: homepage
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: homepage
+    type: integer
+  - collection: mobile_centers
+    field: id
+    meta:
+      collection: mobile_centers
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: mobile_centers
+    type: integer
+  - collection: mobile_centers
+    field: text
+    meta:
+      collection: mobile_centers
+      conditions: null
+      display: null
+      display_options: null
+      field: text
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: Описание блока «Мобильные центры»
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Описание блока
+        - language: en-US
+          translation: Описание блока
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: text
+      numeric_precision: null
+      numeric_scale: null
+      table: mobile_centers
+    type: text
+  - collection: mobile_centers
+    field: title
+    meta:
+      collection: mobile_centers
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: Заголовок блока «Мобильные центры»
+      options: null
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Заголовок блока
+        - language: en-US
+          translation: Заголовок блока
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: title
+      numeric_precision: null
+      numeric_scale: null
+      table: mobile_centers
+    type: string
+  - collection: mobile_centers_cities
+    field: id
+    meta:
+      collection: mobile_centers_cities
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: mobile_centers_cities
+    type: integer
+  - collection: mobile_centers_cities
+    field: latitude
+    meta:
+      collection: mobile_centers_cities
+      conditions: null
+      display: null
+      display_options: null
+      field: latitude
+      group: null
+      hidden: false
+      interface: input
+      note: Широта (latitude)
+      options:
+        placeholder: '41.299500'
+      readonly: false
+      required: true
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Широта (latitude)
+        - language: en-US
+          translation: Широта (latitude)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: decimal
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: latitude
+      numeric_precision: 10
+      numeric_scale: 6
+      table: mobile_centers_cities
+    type: decimal
+  - collection: mobile_centers_cities
+    field: longitude
+    meta:
+      collection: mobile_centers_cities
+      conditions: null
+      display: null
+      display_options: null
+      field: longitude
+      group: null
+      hidden: false
+      interface: input
+      note: Долгота (longitude)
+      options:
+        placeholder: '69.240100'
+      readonly: false
+      required: true
+      sort: 6
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Долгота (longitude)
+        - language: en-US
+          translation: Долгота (longitude)
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: decimal
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: longitude
+      numeric_precision: 10
+      numeric_scale: 6
+      table: mobile_centers_cities
+    type: decimal
+  - collection: mobile_centers_cities
+    field: name
+    meta:
+      collection: mobile_centers_cities
+      conditions: null
+      display: null
+      display_options: null
+      field: name
+      group: null
+      hidden: false
+      interface: input
+      note: Название города
+      options: null
+      readonly: false
+      required: true
+      sort: 4
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Название города
+        - language: en-US
+          translation: Название города
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: name
+      numeric_precision: null
+      numeric_scale: null
+      table: mobile_centers_cities
+    type: string
+  - collection: mobile_centers_cities
+    field: sort
+    meta:
+      collection: mobile_centers_cities
+      conditions: null
+      display: null
+      display_options: null
+      field: sort
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: sort
+      numeric_precision: 10
+      numeric_scale: 0
+      table: mobile_centers_cities
+    type: integer
+  - collection: mobile_centers_cities
+    field: status
+    meta:
+      collection: mobile_centers_cities
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: $t:published
+            value: published
+            background: var(--primary)
+            foreground: '#FFFFFF'
+          - text: $t:draft
+            value: draft
+            background: '#D3DAE4'
+            foreground: '#18222F'
+          - text: $t:archived
+            value: archived
+            background: var(--warning)
+            foreground: '#FFFFFF'
+        showAsDot: true
+      field: status
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: Статус публикации
+      options:
+        choices:
+          - text: $t:published
+            value: published
+          - text: $t:draft
+            value: draft
+          - text: $t:archived
+            value: archived
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Статус публикации
+        - language: en-US
+          translation: Статус публикации
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: published
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: status
+      numeric_precision: null
+      numeric_scale: null
+      table: mobile_centers_cities
+    type: string
+  - collection: news
+    field: content
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: content
+      group: null
+      hidden: false
+      interface: input-rich-text-md
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 11
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Основной текст
+        - language: en-US
+          translation: Основной текст
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: content
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: text
+  - collection: news
+    field: date
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: date
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 7
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Дата публикации
+        - language: en-US
+          translation: Дата публикации
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: date
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: string
+  - collection: news
+    field: date_created
+    meta:
+      collection: news
+      conditions: null
+      display: datetime
+      display_options:
+        relative: true
+      field: date_created
+      group: null
+      hidden: true
+      interface: datetime
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 2
+      special:
+        - date-created
+      translations: null
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: timestamp
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: date_created
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: timestamp
+  - collection: news
+    field: desc
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: desc
+      group: null
+      hidden: false
+      interface: input-rich-text-html
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 9
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Дополнительный текст
+        - language: en-US
+          translation: Дополнительный текст
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: desc
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: text
+  - collection: news
+    field: id
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: news
+    type: integer
+  - collection: news
+    field: img
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: img
+      group: null
+      hidden: false
+      interface: file-image
+      note: null
+      options:
+        crop: false
+      readonly: false
+      required: false
+      sort: 4
+      special:
+        - file
+      translations:
+        - language: ru-RU
+          translation: Изображение
+        - language: en-US
+          translation: Изображение
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: img
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: uuid
+  - collection: news
+    field: infoCard
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: infoCard
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Краткое описание для карточки
+        - language: en-US
+          translation: Краткое описание для карточки
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: infoCard
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: string
+  - collection: news
+    field: isMedia
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: isMedia
+      group: null
+      hidden: false
+      interface: boolean
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special:
+        - cast-boolean
+      translations:
+        - language: ru-RU
+          translation: Публикация в СМИ
+        - language: en-US
+          translation: Публикация в СМИ
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: boolean
+      default_value: false
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: isMedia
+      numeric_precision: 3
+      numeric_scale: 0
+      table: news
+    type: boolean
+  - collection: news
+    field: secondvideo
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: secondvideo
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options:
+        placeholder: https://www.youtube.com/embed/w3jpKJSrV_k
+      readonly: false
+      required: false
+      sort: 10
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Второе видео (ссылка)
+        - language: en-US
+          translation: Второе видео (ссылка)
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: secondvideo
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: string
+  - collection: news
+    field: title
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Заголовок
+        - language: en-US
+          translation: Заголовок
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: title
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: string
+  - collection: news
+    field: video
+    meta:
+      collection: news
+      conditions: null
+      display: null
+      display_options: null
+      field: video
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options:
+        placeholder: https://www.youtube.com/embed/XW2GbaY1n0Q
+      readonly: false
+      required: false
+      sort: 8
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Видео (ссылка)
+        - language: en-US
+          translation: Видео (ссылка)
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: video
+      numeric_precision: null
+      numeric_scale: null
+      table: news
+    type: string
+  - collection: news_dfghdsa
+    field: collection
+    meta:
+      collection: news_dfghdsa
+      conditions: null
+      display: null
+      display_options: null
+      field: collection
+      group: null
+      hidden: true
+      interface: null
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: collection
+      numeric_precision: null
+      numeric_scale: null
+      table: news_dfghdsa
+    type: string
+  - collection: news_dfghdsa
+    field: id
+    meta:
+      collection: news_dfghdsa
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: null
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: news_dfghdsa
+    type: integer
+  - collection: news_dfghdsa
+    field: item
+    meta:
+      collection: news_dfghdsa
+      conditions: null
+      display: null
+      display_options: null
+      field: item
+      group: null
+      hidden: true
+      interface: null
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: item
+      numeric_precision: null
+      numeric_scale: null
+      table: news_dfghdsa
+    type: string
+  - collection: news_dfghdsa
+    field: news_id
+    meta:
+      collection: news_dfghdsa
+      conditions: null
+      display: null
+      display_options: null
+      field: news_id
+      group: null
+      hidden: true
+      interface: null
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: news
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: news_id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: news_dfghdsa
+    type: integer
+  - collection: partners
+    field: id
+    meta:
+      collection: partners
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: partners
+    type: integer
+  - collection: partners
+    field: img
+    meta:
+      collection: partners
+      conditions: null
+      display: null
+      display_options: null
+      field: img
+      group: null
+      hidden: false
+      interface: file-image
+      note: null
+      options: null
+      readonly: false
+      required: true
+      sort: null
+      special:
+        - file
+      translations:
+        - language: ru-RU
+          translation: Логотип
+        - language: en-US
+          translation: Логотип
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: img
+      numeric_precision: null
+      numeric_scale: null
+      table: partners
+    type: uuid
+  - collection: partners
+    field: url
+    meta:
+      collection: partners
+      conditions: null
+      display: null
+      display_options: null
+      field: url
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Ссылка на сайт партнёра
+        - language: en-US
+          translation: Ссылка на сайт партнёра
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: url
+      numeric_precision: null
+      numeric_scale: null
+      table: partners
+    type: string
+  - collection: reports
+    field: file
+    meta:
+      collection: reports
+      conditions: null
+      display: file
+      display_options: null
+      field: file
+      group: null
+      hidden: false
+      interface: file
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special:
+        - file
+      translations:
+        - language: ru-RU
+          translation: Файл (PDF)
+        - language: en-US
+          translation: Файл (PDF)
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: file
+      numeric_precision: null
+      numeric_scale: null
+      table: reports
+    type: uuid
+  - collection: reports
+    field: id
+    meta:
+      collection: reports
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: reports
+    type: integer
+  - collection: reports
+    field: link
+    meta:
+      collection: reports
+      conditions: null
+      display: null
+      display_options: null
+      field: link
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: https://infarct.ru/server/assets/
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: link
+      numeric_precision: null
+      numeric_scale: null
+      table: reports
+    type: string
+  - collection: reports
+    field: title
+    meta:
+      collection: reports
+      conditions: null
+      display: null
+      display_options: null
+      field: title
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Название документа
+        - language: en-US
+          translation: Название документа
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: title
+      numeric_precision: null
+      numeric_scale: null
+      table: reports
+    type: string
+  - collection: reports
+    field: type
+    meta:
+      collection: reports
+      conditions: null
+      display: null
+      display_options: null
+      field: type
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: null
+      options:
+        choices:
+          - text: Документы
+            value: documents
+          - text: Отчеты
+            value: reports
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Категория (Отчёты / Документы)
+        - language: en-US
+          translation: Категория (Отчёты / Документы)
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: type
+      numeric_precision: null
+      numeric_scale: null
+      table: reports
+    type: string
+  - collection: reports
+    field: year
+    meta:
+      collection: reports
+      conditions: null
+      display: null
+      display_options: null
+      field: year
+      group: null
+      hidden: false
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: null
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Год
+        - language: en-US
+          translation: Год
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: year
+      numeric_precision: null
+      numeric_scale: null
+      table: reports
+    type: string
+  - collection: team
+    field: description
+    meta:
+      collection: team
+      conditions: null
+      display: null
+      display_options: null
+      field: description
+      group: null
+      hidden: false
+      interface: input-multiline
+      note: Должность, специализация, регалии
+      options: null
+      readonly: false
+      required: false
+      sort: 5
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Описание / должность
+        - language: en-US
+          translation: Описание / должность
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: text
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 65535
+      name: description
+      numeric_precision: null
+      numeric_scale: null
+      table: team
+    type: text
+  - collection: team
+    field: full_name
+    meta:
+      collection: team
+      conditions: null
+      display: null
+      display_options: null
+      field: full_name
+      group: null
+      hidden: false
+      interface: input
+      note: ФИО участника команды
+      options: null
+      readonly: false
+      required: true
+      sort: 4
+      special: null
+      translations:
+        - language: ru-RU
+          translation: ФИО
+        - language: en-US
+          translation: ФИО
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: full_name
+      numeric_precision: null
+      numeric_scale: null
+      table: team
+    type: string
+  - collection: team
+    field: id
+    meta:
+      collection: team
+      conditions: null
+      display: null
+      display_options: null
+      field: id
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: true
+      required: false
+      sort: 1
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int unsigned
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: true
+      is_generated: false
+      is_nullable: false
+      is_primary_key: true
+      is_unique: false
+      max_length: null
+      name: id
+      numeric_precision: 10
+      numeric_scale: 0
+      table: team
+    type: integer
+  - collection: team
+    field: photo
+    meta:
+      collection: team
+      conditions: null
+      display: null
+      display_options: null
+      field: photo
+      group: null
+      hidden: false
+      interface: file-image
+      note: Фотография участника
+      options: null
+      readonly: false
+      required: false
+      sort: 6
+      special:
+        - file
+      translations:
+        - language: ru-RU
+          translation: Фотография
+        - language: en-US
+          translation: Фотография
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: char
+      default_value: null
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: 36
+      name: photo
+      numeric_precision: null
+      numeric_scale: null
+      table: team
+    type: uuid
+  - collection: team
+    field: sort
+    meta:
+      collection: team
+      conditions: null
+      display: null
+      display_options: null
+      field: sort
+      group: null
+      hidden: true
+      interface: input
+      note: null
+      options: null
+      readonly: false
+      required: false
+      sort: 3
+      special: null
+      translations: null
+      validation: null
+      validation_message: null
+      width: full
+    schema:
+      comment: ''
+      data_type: int
+      default_value: null
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: true
+      is_primary_key: false
+      is_unique: false
+      max_length: null
+      name: sort
+      numeric_precision: 10
+      numeric_scale: 0
+      table: team
+    type: integer
+  - collection: team
+    field: status
+    meta:
+      collection: team
+      conditions: null
+      display: labels
+      display_options:
+        choices:
+          - text: $t:published
+            value: published
+            background: var(--primary)
+            foreground: '#FFFFFF'
+          - text: $t:draft
+            value: draft
+            background: '#D3DAE4'
+            foreground: '#18222F'
+          - text: $t:archived
+            value: archived
+            background: var(--warning)
+            foreground: '#FFFFFF'
+        showAsDot: true
+      field: status
+      group: null
+      hidden: false
+      interface: select-dropdown
+      note: Статус публикации
+      options:
+        choices:
+          - text: $t:published
+            value: published
+          - text: $t:draft
+            value: draft
+          - text: $t:archived
+            value: archived
+      readonly: false
+      required: false
+      sort: 2
+      special: null
+      translations:
+        - language: ru-RU
+          translation: Статус публикации
+        - language: en-US
+          translation: Статус публикации
+      validation: null
+      validation_message: null
+      width: half
+    schema:
+      comment: ''
+      data_type: varchar
+      default_value: published
+      foreign_key_column: null
+      foreign_key_table: null
+      generation_expression: null
+      has_auto_increment: false
+      is_generated: false
+      is_nullable: false
+      is_primary_key: false
+      is_unique: false
+      max_length: 255
+      name: status
+      numeric_precision: null
+      numeric_scale: null
+      table: team
+    type: string
+relations:
+  - collection: ambassadors
+    field: photo
+    meta:
+      junction_field: null
+      many_collection: ambassadors
+      many_field: photo
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_files
+    schema:
+      column: photo
+      constraint_name: ambassadors_photo_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: ambassadors
+  - collection: articles
+    field: img
+    meta:
+      junction_field: null
+      many_collection: articles
+      many_field: img
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_files
+    schema:
+      column: img
+      constraint_name: articles_img_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: articles
+  - collection: contacts
+    field: user_updated
+    meta:
+      junction_field: null
+      many_collection: contacts
+      many_field: user_updated
+      one_allowed_collections: null
+      one_collection: directus_users
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_users
+    schema:
+      column: user_updated
+      constraint_name: contacts_user_updated_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_users
+      on_delete: NO ACTION
+      on_update: NO ACTION
+      table: contacts
+  - collection: homepage
+    field: documents_file
+    meta:
+      junction_field: null
+      many_collection: homepage
+      many_field: documents_file
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_files
+    schema:
+      column: documents_file
+      constraint_name: homepage_documents_file_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: homepage
+  - collection: news
+    field: img
+    meta:
+      junction_field: null
+      many_collection: news
+      many_field: img
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_files
+    schema:
+      column: img
+      constraint_name: news_img_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: news
+  - collection: news_dfghdsa
+    field: item
+    meta:
+      junction_field: news_id
+      many_collection: news_dfghdsa
+      many_field: item
+      one_allowed_collections:
+        - news
+      one_collection: null
+      one_collection_field: collection
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: null
+    schema: null
+  - collection: news_dfghdsa
+    field: news_id
+    meta:
+      junction_field: item
+      many_collection: news_dfghdsa
+      many_field: news_id
+      one_allowed_collections: null
+      one_collection: news
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: news
+    schema:
+      column: news_id
+      constraint_name: news_dfghdsa_news_id_foreign
+      foreign_key_column: id
+      foreign_key_table: news
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: news_dfghdsa
+  - collection: partners
+    field: img
+    meta:
+      junction_field: null
+      many_collection: partners
+      many_field: img
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_files
+    schema:
+      column: img
+      constraint_name: partners_img_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: partners
+  - collection: reports
+    field: file
+    meta:
+      junction_field: null
+      many_collection: reports
+      many_field: file
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_files
+    schema:
+      column: file
+      constraint_name: reports_file_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: reports
+  - collection: team
+    field: photo
+    meta:
+      junction_field: null
+      many_collection: team
+      many_field: photo
+      one_allowed_collections: null
+      one_collection: directus_files
+      one_collection_field: null
+      one_deselect_action: nullify
+      one_field: null
+      sort_field: null
+    related_collection: directus_files
+    schema:
+      column: photo
+      constraint_name: team_photo_foreign
+      foreign_key_column: id
+      foreign_key_table: directus_files
+      on_delete: SET NULL
+      on_update: NO ACTION
+      table: team
